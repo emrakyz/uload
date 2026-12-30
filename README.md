@@ -49,3 +49,6 @@ Examples:
 ```
 
 ## TUI-Based File Manager Integration
+
+[uload.webm](https://github.com/user-attachments/assets/b69b41dd-7800-4e68-aeee-99d9b83e4722)
+
