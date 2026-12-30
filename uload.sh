@@ -9,7 +9,7 @@ die() {
 }
 
 usage() {
-    print -r -- 'Usage: uploader.sh [OPTION]... FILE(s)...
+    print -r -- 'Usage: uload.sh [OPTION]... FILE(s)...
 
 Upload files & copy links to the clipboard
 For archives, password is copied as the last line
