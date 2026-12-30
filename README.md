@@ -1,5 +1,5 @@
 ```
-Usage: uploader.sh [OPTION]... FILE(s)...
+Usage: uload.sh [OPTION]... FILE(s)...
 
 Upload files & copy links to the clipboard
 For archives, password is copied as the last line
